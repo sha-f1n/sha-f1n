@@ -1,16 +1,14 @@
-$$
-\huge \textcolor{#FF8C00}{\underline{\text{Hey there, thanks for visiting}}}
-$$
+# $\textcolor{#FF8C00}{\underline{\text{Hey there, thanks for visiting}}}$
 
 Curious to explore complex ideas and execute solutions.
 
 ### Areas of Interest
 
-Software Development · Automation · Cyber Security · Problem Solving
+> Software Development · Automation · Technology · Problem Solving
 
 ### Currently Exploring
 
-New technologies, developer tools, and practical applications of AI.
+> New technologies, developer tools, and practical applications of AI.
 
 ### Let's Connect
 
