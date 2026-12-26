@@ -1,4 +1,6 @@
-$\textcolor{#FF8C00}{\underline{\text{Hey there, thanks for visiting}}}$
+$$
+\huge \textcolor{#FF8C00}{\underline{\text{Hey there, thanks for visiting}}}
+$$
 
 Curious to explore complex ideas and execute solutions.
 
