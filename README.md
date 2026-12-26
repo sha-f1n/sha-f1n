@@ -4,7 +4,7 @@ Curious to explore complex ideas and execute solutions.
 
 ### Areas of Interest
 
-> Software Development · Automation · Technology · Problem Solving
+> Software Development · Automation · Cyber Security · Problem Solving
 
 ### Currently Exploring
 
